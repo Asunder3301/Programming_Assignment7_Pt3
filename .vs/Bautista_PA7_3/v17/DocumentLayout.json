@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\trash\\source\\repos\\Programming_Assignment7\\Bautista_PA7_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA8201-5EF3-4863-9D91-F548AB8CF7D4}|Bautista_PA7_3\\Bautista_PA7_3.vcxproj|C:\\Users\\trash\\source\\repos\\Programming_Assignment7\\Bautista_PA7_3\\Bautista_PA7_3\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2AEA8201-5EF3-4863-9D91-F548AB8CF7D4}|Bautista_PA7_3\\Bautista_PA7_3.vcxproj|solutionrelative:Bautista_PA7_3\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\trash\\source\\repos\\Programming_Assignment7\\Bautista_PA7_3\\Bautista_PA7_3\\Source.cpp",
+              "RelativeDocumentMoniker": "Bautista_PA7_3\\Source.cpp",
+              "ToolTip": "C:\\Users\\trash\\source\\repos\\Programming_Assignment7\\Bautista_PA7_3\\Bautista_PA7_3\\Source.cpp",
+              "RelativeToolTip": "Bautista_PA7_3\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-30T15:31:22.232Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
